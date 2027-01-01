@@ -45,6 +45,23 @@ Tanpa mengikuti format query yang benar, program tidak akan berjalan dengan baik
 
 ---
 
+## 🖼️ Program Preview
+
+Berikut beberapa tampilan program:
+
+![Tampilan awal](preview/TampilanAwal.png)
+![Menampilkan data mahasiswa](preview/SHOW%20MAHASISWA.png)
+![Menampilkan data mata kuliah](preview/SHOW%20MK.png)
+![Menampilkan data nilai](preview/SHOW%20NILAI.png)
+![Menampilkan hasil join](preview/SHOW%20JOIN.png)
+![Insert mahasiswa](preview/INSERT%20MAHASISWA.png)
+![Insert mata kuliah](preview/INSERT%20MK.png)
+![Insert nilai](preview/INSERT%20NILAI.png)
+![Update mahasiswa](preview/UPDATE%20MAHASISWA.png)
+![Delete mahasiswa](preview/DELETE%20Mahasiswa.png)
+
+---
+
 ## 🗄️ Database Structure
 
 - **MAHASISWA**
