@@ -4,7 +4,27 @@
 ![CLI](https://img.shields.io/badge/interface-CLI-green)
 ![Status](https://img.shields.io/badge/status-finished-brightgreen)
 
-A simple CLI-based database system written in **C** that supports query commands similar to SQL.
+## Tentang Proyek
+
+**Mini Database Mahasiswa** adalah aplikasi terminal untuk mengelola data akademik menggunakan bahasa C. Program ini menyediakan perintah bergaya SQL sederhana agar pengguna dapat melihat dan mengubah data mahasiswa tanpa perlu menjalankan database server.
+
+Proyek ini menunjukkan alur pengelolaan data secara menyeluruh: membaca data saat program dimulai, memproses perintah, menjaga data di memori, lalu menyimpan perubahan ke file `.dat`. Data mencakup mahasiswa, program studi, mata kuliah, dan nilai; perintah `SHOW JOIN;` menggabungkan informasi tersebut dalam satu tampilan.
+
+### Alur Penggunaan
+
+1. Program memuat data dari file di folder `data/`.
+2. Pengguna menjalankan perintah seperti `SHOW`, `INSERT`, `UPDATE`, atau `DELETE`.
+3. Program memvalidasi input dan memperbarui data.
+4. Perubahan disimpan kembali ke file sehingga tersedia saat program dijalankan lagi.
+
+### Hal yang Ditunjukkan Proyek Ini
+
+- Pemodelan data dengan `struct` dan pengelolaan record menggunakan array di C.
+- Parsing perintah dan implementasi operasi CRUD.
+- File I/O untuk penyimpanan data lokal tanpa database eksternal.
+- Pemeriksaan duplikasi pada identitas data dan validasi mata kuliah saat menambahkan nilai.
+- Pengurutan data mahasiswa dan mata kuliah ketika record baru dimasukkan.
+- Penggabungan data lintas tabel serta tampilan tabel CLI berwarna.
 
 ---
 
@@ -28,20 +48,13 @@ Tanpa mengikuti format query yang benar, program tidak akan berjalan dengan baik
 
 ## ✨ Features
 
-- Query-based system:
-  - `SHOW`
-  - `INSERT`
-  - `UPDATE`
-  - `DELETE`
-- Manage data:
-  - 👨‍🎓 Mahasiswa
-  - 📚 Mata Kuliah (MK)
-  - 📝 Nilai
-  - 🏫 Prodi
-- 🔗 JOIN antar tabel (Mahasiswa + MK + Nilai + Prodi)
-- CLI table output (rapi & berwarna)
-- File-based storage (`.dat`)
-- Sorting otomatis saat insert
+- Mengelola data mahasiswa, program studi, mata kuliah, dan nilai dengan perintah `SHOW`, `INSERT`, `UPDATE`, dan `DELETE`.
+- Menampilkan daftar tabel dan bantuan melalui `SHOW TABLES;` dan `SHOW HELP;`.
+- Menggabungkan data mahasiswa, prodi, mata kuliah, dan nilai melalui `SHOW JOIN;`.
+- Menyimpan data secara lokal dalam file `.dat` dan memuatnya kembali saat program dimulai.
+- Mencegah data duplikat untuk identitas utama; nilai hanya dapat ditambahkan jika kode mata kuliah tersedia.
+- Menyisipkan data mahasiswa dan mata kuliah secara terurut.
+- Menampilkan hasil dalam tabel CLI dengan warna untuk membantu keterbacaan.
 
 ---
 
@@ -94,7 +107,7 @@ Berikut beberapa tampilan program:
 .
 ├── data/
 │   ├── mahasiswa.dat
-│   ├── mk.dat
+│   ├── mataKuliah.dat
 │   ├── nilai.dat
 │   └── prodi.dat
 │
